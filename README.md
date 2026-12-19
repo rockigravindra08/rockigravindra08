@@ -7,7 +7,7 @@
 
 ## @rockigravindra08 · ReviewHub Private Limited
 [![Website](https://img.shields.io/badge/Website-reviewhubsolutions.com-007ACC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reviewhubsolutions.com)
-[![Email](https://img.shields.io/badge/Email-rockig.ravindra08%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reviewhubsoln@gmail.com)
+[![Email](https://img.shields.io/badge/Email-reviewhubsoln%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reviewhubsoln@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-rockigravindra08-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rockigravindra08)
 
 ## 👨‍💻 About Me
