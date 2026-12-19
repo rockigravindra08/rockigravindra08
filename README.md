@@ -43,13 +43,6 @@ SaaS product development, digital services, and software training programs.
 - Agentic AI coding workflows integrated into Android Studio and VS Code
 - Automated data enrichment pipelines with n8n and SearXNG
 
-## 📈 GitHub Overview
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rockigravindra08&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=rockigravindra08&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</div>
-
 ## 🤝 Connect
 - **GitHub:** [@rockigravindra08](https://github.com/rockigravindra08)
 - **Website:** [reviewhubsolutions.com](https://reviewhubsolutions.com)
