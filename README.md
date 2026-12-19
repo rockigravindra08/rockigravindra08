@@ -11,7 +11,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-rockigravindra08-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rockigravindra08)
 
 ## 👨‍💻 About Me
-I build privacy-first, offline-first Android utility applications, full-stack web platforms, and local AI/ML workflows designed to run efficiently on consumer hardware.
+I build privacy-first, offline-first Android applications, full-stack web platforms and local AI/ML workflows designed to run efficiently on consumer hardware.
 
 *My mission:* Build practical, privacy-focused software and accessible tools without unnecessary bloat or paywalls.
 
