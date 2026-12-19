@@ -1,6 +1,6 @@
 <!-- Optional Banner: Upload a banner image to an assets/ folder in your repo and update the path below -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=200&section=header&text=RAVINDRA%20KUMAR%20SINGH&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20%26%20ANDROID%20BUILDER&descAlignY=58&descSize=16" width="100%" alt="Banner" />
+  <img src="https://github.com/rockigravindra08/rockigravindra08/blob/main/GitHub-Banner.png" width="100%" alt="Banner" />
 </div>
 
 # ReviewHub Solutions | AI. SOFTWARE. GUIDE.
