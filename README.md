@@ -68,4 +68,4 @@ SaaS product development, digital services, and software training programs.
 
 ## 💡 BUILD · OPTIMIZE · AUTOMATE · SHIP
 
-*Thanks for visiting my profile. Keep building!*
+*Keep building always.!*
