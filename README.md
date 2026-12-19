@@ -47,7 +47,6 @@ SaaS product development, digital services, and software training programs.
 ## 📈 GitHub Overview
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=rockigravindra08&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rockigravindra08&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=rockigravindra08&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </div>
