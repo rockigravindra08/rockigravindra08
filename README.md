@@ -3,12 +3,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00d4ff&height=200&section=header&text=RAVINDRA%20KUMAR%20SINGH&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20%26%20ANDROID%20BUILDER&descAlignY=58&descSize=16" width="100%" alt="Banner" />
 </div>
 
-# RAVINDRA KUMAR SINGH | SOFTWARE & AI DEVELOPER
+# ReviewHub Solutions | AI. SOFTWARE. GUIDE.
 
 ## @rockigravindra08 · ReviewHub Private Limited
-
 [![Website](https://img.shields.io/badge/Website-reviewhubsolutions.com-007ACC?style=for-the-badge&logo=googlechrome&logoColor=white)](https://reviewhubsolutions.com)
-[![Email](https://img.shields.io/badge/Email-rockig.ravindra08%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rockig.ravindra08@gmail.com)
+[![Email](https://img.shields.io/badge/Email-rockig.ravindra08%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reviewhubsoln@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-rockigravindra08-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rockigravindra08)
 
 ## 👨‍💻 About Me
@@ -54,7 +53,6 @@ SaaS product development, digital services, and software training programs.
 ## 🤝 Connect
 - **GitHub:** [@rockigravindra08](https://github.com/rockigravindra08)
 - **Website:** [reviewhubsolutions.com](https://reviewhubsolutions.com)
-- **Location:** Maharashtra, India
 
 ## 💡 BUILD · OPTIMIZE · AUTOMATE · SHIP
 *Keep building always.!*
